@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# 解压后的工作目录（仓库只存 zip，不存解压内容）
+BookMyHotel-Project-v2/
